@@ -1,0 +1,177 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background:#0b1120;
+  color: white;
+}
+
+    
+.profile-img {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #38bdf8;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: #111b30;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar h2 {
+  color: #38bdf8;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  color: #38bdf8;
+}
+
+.home {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 50px 8%;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.home h1 {
+  font-size: 50px;
+  color: #38bdf8;
+  margin: 12px 0;
+}
+
+.home h2 {
+  margin-bottom: 15px;
+}
+
+.home p {
+  max-width: 450px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+  color: #cbd5e1;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #38bdf8;
+  color: #07111f;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.profile {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #38bdf8, #8b5cf6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle {
+  font-size: 65px;
+  font-weight: bold;
+}
+
+.section {
+  padding: 75px 8%;
+  text-align: center;
+}
+
+.section h1 {
+  color: #38bdf8;
+  font-size: 35px;
+  margin-bottom: 25px;
+}
+
+.section p {
+  max-width: 750px;
+  margin: auto;
+  line-height: 1.8;
+  color: #cbd5e1;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card, .project {
+  background: #17243b;
+  padding: 30px;
+  border-radius: 12px;
+  min-width: 150px;
+  transition: 0.3s;
+}
+
+.card:hover, .project:hover {
+  transform: translateY(-8px);
+  background: #233754;
+}
+
+.project {
+  width: 250px;
+}
+
+.project h2 {
+  color: #38bdf8;
+  margin-bottom: 15px;
+}
+
+footer {
+  background: #111b30;
+  padding: 25px;
+  text-align: center;
+  color: #cbd5e1;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .navbar ul {
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .home {
+    text-align: center;
+  }
+
+  .home h1 {
+    font-size: 35px;
+  }
+}

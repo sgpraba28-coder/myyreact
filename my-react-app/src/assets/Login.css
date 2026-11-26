@@ -1,0 +1,59 @@
+body {
+    background-color: lightblue;
+}
+
+#Form {
+    width: 450px;
+    height: 450px;
+    margin: 10px auto;
+    padding: 15px;
+    background-color: lightcyan;
+    border: 2px solid skyblue;
+    border-radius: 10px;
+}
+
+#Form h1 {
+    text-align: center;
+    color: white;
+    background-color: blue;
+    padding: 8px;
+    font-size: 25px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+#Form form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#Form .mb-3 {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+#Form label {
+    width: 125px;
+    text-align: right;
+    color: black;
+    font-weight: bold;
+}
+
+#Form input {
+    flex: 1;
+    padding: 5px;
+    border: 2px solid skyblue;
+    border-radius: 5px;
+}
+
+.btn{
+    width: 60%;
+    margin: 0 auto;
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 8px;
+    border-radius: 5px;
+}
